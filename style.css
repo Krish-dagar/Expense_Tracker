@@ -1,0 +1,111 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #0f1117;
+  color: #e8eaf0;
+  min-height: 100vh;
+}
+
+/* TOP BAR */
+.topbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 14px 24px;
+  background: #1a1d27;
+  border-bottom: 1px solid #2a2d3a;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+
+.topbar button {
+  width: auto;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: all 0.18s ease;
+}
+
+.btn-logout { background: transparent; color: #aaa; border-color: #3a3d4a; }
+.btn-logout:hover { background: #2a2d3a; color: #eee; }
+
+/* LAYOUT */
+.container { max-width: 520px; margin: 32px auto; padding: 0 16px 48px; }
+
+h1 { text-align: center; font-size: 22px; font-weight: 700; margin-bottom: 24px; }
+
+.box {
+  background: #1a1d27;
+  padding: 20px 22px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  border: 1px solid #2a2d3a;
+}
+
+.box h3 {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #007bff;
+  margin-bottom: 14px;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%; margin: 6px 0; padding: 10px 12px;
+  border: 1.5px solid #3a3d4a; border-radius: 8px;
+  font-size: 14px; background: #22253a; color: #e8eaf0;
+  transition: border-color 0.15s; outline: none;
+}
+input:focus, select:focus { border-color: #007bff; }
+
+/* select dropdown options */
+select option { background: #22253a; color: #e8eaf0; }
+
+/* BUTTONS */
+button {
+  width: 100%; margin: 8px 0 2px; padding: 10px 14px;
+  border-radius: 8px; font-size: 14px; font-weight: 500;
+  background: #007bff; color: white; border: none;
+  cursor: pointer; transition: background 0.18s ease;
+}
+button:hover { background: #0056b3; }
+
+/* SUMMARY */
+.box p {
+  font-size: 14px; padding: 7px 0;
+  border-bottom: 1px solid #2a2d3a;
+  display: flex; justify-content: space-between;
+}
+.box p:last-of-type { border-bottom: none; }
+.box p span { font-weight: 600; }
+
+/* PROGRESS */
+progress {
+  width: 100%; height: 8px; border-radius: 99px;
+  appearance: none; margin-top: 10px; border: none;
+  background: #2a2d3a;
+}
+progress::-webkit-progress-bar { background: #2a2d3a; border-radius: 99px; }
+progress::-webkit-progress-value { background: #007bff; border-radius: 99px; }
+
+/* EXPENSE LIST */
+ul { list-style: none; padding: 0; }
+li {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 9px 4px; border-bottom: 1px solid #2a2d3a; font-size: 14px;
+}
+li:last-child { border-bottom: none; }
+li button {
+  width: auto; margin: 0; padding: 4px 10px; font-size: 12px;
+  background: transparent; color: #999;
+  border: 1px solid #3a3d4a; border-radius: 6px;
+}
+li button:hover { background: #2a0a0a; color: #cc3333; border-color: #5a2a2a; }
